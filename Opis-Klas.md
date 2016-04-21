@@ -15,7 +15,7 @@ Pierwszą stroną jest UML klas, wraz z ich krótkim opisem.
 
 **Parser** - Interfejs zamieniający obiekt na przystępne do wysłania dane, i na odwrót
 
-**CinemaHallParser ** - pozwala zamienić obiekty bazy danych na takie przedstawione w sposób który jest łatwo wysłać do frontendu. ( czyli np. umieszcza je w tablicy, albo HashMapie ). 
+**CinemaHallParser** - pozwala zamienić obiekty bazy danych na takie przedstawione w sposób który jest łatwo wysłać do frontendu. ( czyli np. umieszcza je w tablicy, albo HashMapie ). 
 
 **CinemaHallFactory** - klasa budująca dane do wysłania na podstawie CinemaHallParser oraz CinemaHallDao.  
 
