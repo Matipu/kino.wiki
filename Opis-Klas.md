@@ -21,8 +21,8 @@ Pierwszą stroną jest UML klas, wraz z ich krótkim opisem.
 
 
 
-1.MainController
-2.SecurityController, ForumController, Movie Filters
-3.SeatsDao, ReservationDao, SeanceDao, TransactionsDao, UserDao, MOvieDao, CinemaHallDao, ThreadDao, PostDao
-4.Post,Thread, User, Transaction, Séance, Reservation, Seats, Movie, CinemaHall
-5.CinemaHallFactory, CinemaHallParser, Parser ( wszelkie inne p[arsery, oraz factorki ) 
+**1.**MainController
+**2.**SecurityController, ForumController, Movie Filters
+**3.**SeatsDao, ReservationDao, SeanceDao, TransactionsDao, UserDao, MOvieDao, CinemaHallDao, ThreadDao, PostDao
+**4.**Post,Thread, User, Transaction, Séance, Reservation, Seats, Movie, CinemaHall
+**5.**CinemaHallFactory, CinemaHallParser, Parser ( wszelkie inne parsery, oraz factorki ) 
